@@ -61,8 +61,8 @@ public class Task1 {
         int result = fibonacci(5, 0);
         System.out.println("Результат: fib(5) = " + result);
 
-        System.out.println("\nПоследовательность чисел Фибоначчи (0..10):");
-        for (int i = 0; i <= 10; i++) {
+        System.out.println("\nПоследовательность чисел Фибоначчи (0..3):");
+        for (int i = 0; i <= 3; i++) {
             System.out.print(fibonacci(i, 0) + " ");
         }
         System.out.println();
