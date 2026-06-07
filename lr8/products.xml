@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<products>
+        
+    <product>
+                
+        <name>Молоко</name>
+                
+        <category>Молочные</category>
+                
+        <price>89.90</price>
+                
+        <quantity>2</quantity>
+            
+    </product>
+        
+    <product>
+                
+        <name>Хлеб</name>
+                
+        <category>Выпечка</category>
+                
+        <price>45.00</price>
+                
+        <quantity>1</quantity>
+            
+    </product>
+        
+    <product>
+                
+        <name>Яблоки</name>
+                
+        <category>Фрукты</category>
+                
+        <price>120.50</price>
+                
+        <quantity>5</quantity>
+            
+    </product>
+    
+    <product>
+        <name>Плюшка Московская</name>
+        <category>Выпечка</category>
+        <price>30</price>
+        <quantity>6</quantity>
+    </product>
+</products>
